@@ -1,0 +1,13 @@
+{
+  "name": "kerberflow-deploy-sandbox-02",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-03",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kerberflow-deploy-sandbox-02-db",
+      "database_id": "dc4bf65e-7b8b-4b9e-ad77-344d4bc56643"
+    }
+  ]
+}
